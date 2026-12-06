@@ -1,0 +1,37 @@
+------------------------------------------------------------
+Server listening on TCP port 6103
+TCP window size: 85.3 KByte (default)
+------------------------------------------------------------
+[  6] local 192.168.1.9 port 6103 connected with 192.168.1.3 port 60608
+[ ID] Interval       Transfer     Bandwidth
+[  6]  0.0- 1.0 sec   964 KBytes  7.90 Mbits/sec
+[  6]  1.0- 2.0 sec  1.04 MBytes  8.76 Mbits/sec
+[  6]  2.0- 3.0 sec  1.04 MBytes  8.69 Mbits/sec
+[  6]  3.0- 4.0 sec  1.05 MBytes  8.83 Mbits/sec
+[  6]  4.0- 5.0 sec  1.07 MBytes  8.97 Mbits/sec
+[  6]  5.0- 6.0 sec  1.05 MBytes  8.83 Mbits/sec
+[  6]  6.0- 7.0 sec  1.06 MBytes  8.86 Mbits/sec
+[  6]  7.0- 8.0 sec  1.06 MBytes  8.93 Mbits/sec
+[  6]  8.0- 9.0 sec  1.05 MBytes  8.83 Mbits/sec
+[  6]  9.0-10.0 sec  1.06 MBytes  8.86 Mbits/sec
+[  6] 10.0-11.0 sec  1.05 MBytes  8.83 Mbits/sec
+[  6] 11.0-12.0 sec  1.04 MBytes  8.72 Mbits/sec
+[  6] 12.0-13.0 sec  1.04 MBytes  8.69 Mbits/sec
+[  6] 13.0-14.0 sec  1.06 MBytes  8.86 Mbits/sec
+[  6] 14.0-15.0 sec  1.05 MBytes  8.83 Mbits/sec
+[  6] 15.0-16.0 sec  1.08 MBytes  9.04 Mbits/sec
+[  6] 16.0-17.0 sec  1.05 MBytes  8.84 Mbits/sec
+[  6] 17.0-18.0 sec  1.04 MBytes  8.75 Mbits/sec
+[  6] 18.0-19.0 sec  1.08 MBytes  9.04 Mbits/sec
+[  6] 19.0-20.0 sec  1.04 MBytes  8.76 Mbits/sec
+[  6] 20.0-21.0 sec  1.06 MBytes  8.86 Mbits/sec
+[  6] 21.0-22.0 sec  1.05 MBytes  8.79 Mbits/sec
+[  6] 22.0-23.0 sec  1.05 MBytes  8.83 Mbits/sec
+[  6] 23.0-24.0 sec  1.05 MBytes  8.83 Mbits/sec
+[  6] 24.0-25.0 sec  1.07 MBytes  8.97 Mbits/sec
+[  6] 25.0-26.0 sec  1.04 MBytes  8.72 Mbits/sec
+[  6] 26.0-27.0 sec  1.06 MBytes  8.86 Mbits/sec
+[  6] 27.0-28.0 sec  1.04 MBytes  8.76 Mbits/sec
+[  6] 28.0-29.0 sec  1.06 MBytes  8.90 Mbits/sec
+[  6] 29.0-30.0 sec  1.04 MBytes  8.69 Mbits/sec
+[  6]  0.0-30.2 sec  31.6 MBytes  8.78 Mbits/sec

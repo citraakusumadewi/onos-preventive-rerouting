@@ -1,0 +1,48 @@
+tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
+listening on s2-eth1, link-type EN10MB (Ethernet), capture size 262144 bytes
+1796555461.242291 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 1, length 64
+1796555461.242327 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 1, length 64
+1796555461.444480 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 2, length 64
+1796555461.444536 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 2, length 64
+1796555461.647693 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 3, length 64
+1796555461.647723 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 3, length 64
+1796555461.852512 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 4, length 64
+1796555461.852554 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 4, length 64
+1796555462.057091 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 5, length 64
+1796555462.057142 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 5, length 64
+1796555462.260728 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 6, length 64
+1796555462.260767 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 6, length 64
+1796555462.465040 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 7, length 64
+1796555462.465087 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 7, length 64
+1796555462.668263 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 8, length 64
+1796555462.668313 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 8, length 64
+1796555462.872252 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 9, length 64
+1796555462.872327 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 9, length 64
+1796555463.075970 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 10, length 64
+1796555463.076008 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 10, length 64
+1796555463.282225 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 11, length 64
+1796555463.282281 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 11, length 64
+1796555463.483985 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 12, length 64
+1796555463.484061 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 12, length 64
+1796555463.688954 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 13, length 64
+1796555463.689008 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 13, length 64
+1796555463.894158 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 14, length 64
+1796555463.894210 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 14, length 64
+1796555464.097471 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 15, length 64
+1796555464.097532 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 15, length 64
+1796555464.300499 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 16, length 64
+1796555464.300539 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 16, length 64
+1796555464.504955 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 17, length 64
+1796555464.505005 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 17, length 64
+1796555464.706320 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 18, length 64
+1796555464.706357 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 18, length 64
+1796555464.908654 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 19, length 64
+1796555464.908696 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 19, length 64
+1796555465.112013 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 20, length 64
+1796555465.112044 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 20, length 64
+1796555465.316884 IP 192.168.1.1 > 192.168.1.9: ICMP echo request, id 3170, seq 21, length 64
+1796555465.316927 IP 192.168.1.9 > 192.168.1.1: ICMP echo reply, id 3170, seq 21, length 64
+tcpdump: pcap_loop: The interface went down
+42 packets captured
+50 packets received by filter
+0 packets dropped by kernel

@@ -1,0 +1,6 @@
+tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
+listening on s2-eth2, link-type EN10MB (Ethernet), capture size 262144 bytes
+1796564655.827838 IP 192.168.1.1.59568 > 192.168.1.9.6401: Flags [P.], seq 4019662994:4019674578, ack 3723334164, win 83, options [nop,nop,TS val 1470640074 ecr 2636997788], length 11584
+1 packet captured
+23 packets received by filter
+0 packets dropped by kernel

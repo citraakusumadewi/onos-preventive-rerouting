@@ -1,0 +1,32 @@
+------------------------------------------------------------
+Client connecting to 192.168.1.9, UDP port 5002
+Sending 1470 byte datagrams, IPG target: 320.43 us (kalman adjust)
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  3] local 192.168.1.1 port 59988 connected with 192.168.1.9 port 5002
+[ ID] Interval       Transfer     Bandwidth
+[  3]  0.0- 1.0 sec  4.21 MBytes  35.3 Mbits/sec
+[  3]  1.0- 2.0 sec   900 KBytes  7.37 Mbits/sec
+[  3]  2.0- 3.0 sec  1.54 MBytes  12.9 Mbits/sec
+[  3]  3.0- 4.0 sec  1.41 MBytes  11.8 Mbits/sec
+[  3]  4.0- 5.0 sec  1.65 MBytes  13.8 Mbits/sec
+[  3]  5.0- 6.0 sec  1.90 MBytes  16.0 Mbits/sec
+[  3]  6.0- 7.0 sec  2.04 MBytes  17.1 Mbits/sec
+[  3]  7.0- 8.0 sec  2.04 MBytes  17.1 Mbits/sec
+[  3]  8.0- 9.0 sec  2.11 MBytes  17.7 Mbits/sec
+[  3]  9.0-10.0 sec  2.11 MBytes  17.7 Mbits/sec
+[  3] 10.0-11.0 sec  1.84 MBytes  15.4 Mbits/sec
+[  3] 11.0-12.0 sec  2.07 MBytes  17.4 Mbits/sec
+[  3] 12.0-13.0 sec  2.07 MBytes  17.4 Mbits/sec
+[  3] 13.0-14.0 sec  2.13 MBytes  17.9 Mbits/sec
+[  3] 14.0-15.0 sec  2.10 MBytes  17.7 Mbits/sec
+[  3] 15.0-16.0 sec  2.10 MBytes  17.6 Mbits/sec
+[  3] 16.0-17.0 sec  2.15 MBytes  18.0 Mbits/sec
+[  3] 17.0-18.0 sec  2.11 MBytes  17.7 Mbits/sec
+[  3] 18.0-19.0 sec  2.15 MBytes  18.1 Mbits/sec
+[  3] 19.0-20.0 sec  2.07 MBytes  17.3 Mbits/sec
+[  3]  0.0-20.0 sec  40.7 MBytes  17.1 Mbits/sec
+[  3] Sent 29012 datagrams
+[  3] Server Report:
+[  3]  0.0-19.4 sec  37.9 MBytes  16.4 Mbits/sec   2.337 ms 1954/29012 (6.7%)
+[  3] 0.0000-19.3868 sec  844 datagrams received out-of-order

@@ -1,0 +1,4 @@
+First reply after link down: 176.891 ms
+First successful sequence: 26
+148 packets transmitted, 148 received, 0% packet loss, time 29978ms
+rtt min/avg/max/mdev = 0.062/0.842/104.330/8.536 ms

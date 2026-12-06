@@ -1,0 +1,38 @@
+------------------------------------------------------------
+Server listening on UDP port 6202
+Receiving 1470 byte datagrams
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  5] local 192.168.1.9 port 6202 connected with 192.168.1.2 port 35112
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  5]  0.0- 1.0 sec   715 KBytes  5.86 Mbits/sec   1.444 ms    0/  498 (0%)
+[  5]  1.0- 2.0 sec   686 KBytes  5.62 Mbits/sec   5.137 ms    0/  478 (0%)
+[  5]  2.0- 3.0 sec   724 KBytes  5.93 Mbits/sec   5.469 ms    0/  504 (0%)
+[  5]  3.0- 4.0 sec   689 KBytes  5.64 Mbits/sec   4.932 ms    0/  480 (0%)
+[  5]  4.0- 5.0 sec   726 KBytes  5.95 Mbits/sec   1.167 ms    0/  506 (0%)
+[  5]  5.0- 6.0 sec   685 KBytes  5.61 Mbits/sec   4.290 ms    0/  477 (0%)
+[  5]  6.0- 7.0 sec   771 KBytes  6.32 Mbits/sec   5.319 ms    0/  537 (0%)
+[  5]  7.0- 8.0 sec   738 KBytes  6.04 Mbits/sec   5.041 ms    0/  514 (0%)
+[  5]  8.0- 9.0 sec   709 KBytes  5.81 Mbits/sec   4.757 ms    0/  494 (0%)
+[  5]  9.0-10.0 sec   719 KBytes  5.89 Mbits/sec   5.195 ms    0/  501 (0%)
+[  5] 10.0-11.0 sec   735 KBytes  6.02 Mbits/sec   1.589 ms    0/  512 (0%)
+[  5] 11.0-12.0 sec   706 KBytes  5.79 Mbits/sec   5.570 ms    0/  492 (0%)
+[  5] 12.0-13.0 sec   738 KBytes  6.04 Mbits/sec   3.713 ms    0/  514 (0%)
+[  5] 13.0-14.0 sec   721 KBytes  5.90 Mbits/sec   5.405 ms    0/  502 (0%)
+[  5] 14.0-15.0 sec   718 KBytes  5.88 Mbits/sec   5.212 ms    0/  500 (0%)
+[  5] 15.0-16.0 sec   762 KBytes  6.24 Mbits/sec   2.126 ms    0/  531 (0%)
+[  5] 16.0-17.0 sec   689 KBytes  5.64 Mbits/sec   4.326 ms    0/  480 (0%)
+[  5] 17.0-18.0 sec   711 KBytes  5.82 Mbits/sec   1.348 ms    0/  495 (0%)
+[  5] 18.0-19.0 sec   708 KBytes  5.80 Mbits/sec   4.131 ms    0/  493 (0%)
+[  5] 19.0-20.0 sec   686 KBytes  5.62 Mbits/sec   4.976 ms    0/  478 (0%)
+[  5] 20.0-21.0 sec   686 KBytes  5.62 Mbits/sec   5.120 ms    0/  478 (0%)
+[  5] 21.0-22.0 sec   711 KBytes  5.82 Mbits/sec   3.656 ms    0/  495 (0%)
+[  5] 22.0-23.0 sec   718 KBytes  5.88 Mbits/sec   5.418 ms    0/  500 (0%)
+[  5] 23.0-24.0 sec   696 KBytes  5.70 Mbits/sec   4.473 ms    0/  485 (0%)
+[  5] 24.0-25.0 sec   709 KBytes  5.81 Mbits/sec   3.285 ms    0/  494 (0%)
+[  5] 25.0-26.0 sec   732 KBytes  6.00 Mbits/sec   1.484 ms    0/  510 (0%)
+[  5] 26.0-27.0 sec   647 KBytes  5.30 Mbits/sec   5.163 ms    0/  451 (0%)
+[  5] 27.0-28.0 sec   748 KBytes  6.13 Mbits/sec   1.613 ms    0/  521 (0%)
+[  5] 28.0-29.0 sec   653 KBytes  5.35 Mbits/sec   6.073 ms    0/  455 (0%)
+[  5] 29.0-30.0 sec   736 KBytes  6.03 Mbits/sec   4.782 ms    0/  513 (0%)
+[  5]  0.0-30.2 sec  21.0 MBytes  5.83 Mbits/sec   9.984 ms    0/14973 (0%)

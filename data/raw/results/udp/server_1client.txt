@@ -1,0 +1,30 @@
+------------------------------------------------------------
+Server listening on UDP port 5002
+Receiving 1470 byte datagrams
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  3] local 192.168.1.9 port 5002 connected with 192.168.1.1 port 59988
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  3]  0.0- 1.0 sec  1.53 MBytes  12.8 Mbits/sec  92.070 ms 2005/ 3094 (65%)
+[  3] 0.0000-1.0000 sec  793 datagrams received out-of-order
+[  3]  1.0- 2.0 sec  1.86 MBytes  15.6 Mbits/sec   1.335 ms    0/ 1277 (0%)
+[  3] 1.0000-2.0000 sec  51 datagrams received out-of-order
+[  3]  2.0- 3.0 sec  1.39 MBytes  11.6 Mbits/sec   1.140 ms    0/  989 (0%)
+[  3]  3.0- 4.0 sec  1.47 MBytes  12.3 Mbits/sec   2.445 ms    0/ 1046 (0%)
+[  3]  4.0- 5.0 sec  1.78 MBytes  14.9 Mbits/sec   0.950 ms    0/ 1270 (0%)
+[  3]  5.0- 6.0 sec  2.00 MBytes  16.8 Mbits/sec   1.169 ms    0/ 1427 (0%)
+[  3]  6.0- 7.0 sec  2.09 MBytes  17.6 Mbits/sec   1.312 ms    0/ 1494 (0%)
+[  3]  7.0- 8.0 sec  2.07 MBytes  17.3 Mbits/sec   1.000 ms    0/ 1473 (0%)
+[  3]  8.0- 9.0 sec  2.10 MBytes  17.6 Mbits/sec   0.885 ms    0/ 1499 (0%)
+[  3]  9.0-10.0 sec  2.08 MBytes  17.5 Mbits/sec   2.226 ms    0/ 1485 (0%)
+[  3] 10.0-11.0 sec  1.84 MBytes  15.4 Mbits/sec   1.694 ms    0/ 1311 (0%)
+[  3] 11.0-12.0 sec  2.09 MBytes  17.6 Mbits/sec   0.793 ms    0/ 1494 (0%)
+[  3] 12.0-13.0 sec  2.12 MBytes  17.8 Mbits/sec   2.434 ms    0/ 1515 (0%)
+[  3] 13.0-14.0 sec  2.09 MBytes  17.5 Mbits/sec   0.877 ms    0/ 1492 (0%)
+[  3] 14.0-15.0 sec  2.12 MBytes  17.8 Mbits/sec   0.745 ms    0/ 1510 (0%)
+[  3] 15.0-16.0 sec  2.11 MBytes  17.7 Mbits/sec   1.473 ms    0/ 1508 (0%)
+[  3] 16.0-17.0 sec  2.13 MBytes  17.9 Mbits/sec   0.910 ms    0/ 1522 (0%)
+[  3] 17.0-18.0 sec  2.14 MBytes  17.9 Mbits/sec   1.476 ms    0/ 1526 (0%)
+[  3] 18.0-19.0 sec  2.11 MBytes  17.7 Mbits/sec   1.691 ms    0/ 1504 (0%)
+[  3]  0.0-19.4 sec  37.9 MBytes  16.4 Mbits/sec   2.338 ms 1954/29012 (6.7%)
+[  3] 0.0000-19.3868 sec  844 datagrams received out-of-order
